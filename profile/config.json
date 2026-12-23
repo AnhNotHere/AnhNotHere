@@ -1,0 +1,71 @@
+{
+  "username": "AnhNotHere",
+  "name": "ANH",
+  "role": "",
+  "location": "Vietnam",
+  "about": [
+    {
+      "message": "Learning Python and C#",
+      "date": "now"
+    }
+  ],
+  "stackFolder": "learning",
+  "stack": [
+    "Python",
+    "C#"
+  ],
+  "projects": [],
+  "links": [
+    {
+      "name": "Instagram",
+      "url": ""
+    },
+    {
+      "name": "LinkedIn",
+      "url": ""
+    },
+    {
+      "name": "Email",
+      "url": ""
+    }
+  ],
+  "draft": [],
+  "photo": {
+    "crop": {
+      "x": 0.16,
+      "y": 0.02,
+      "size": 0.68
+    },
+    "background": 8,
+    "lines": 0.35,
+    "flat": 0.75
+  },
+  "colors": {
+    "light": {
+      "card": "#FFFFFF",
+      "border": "#D3E2F5",
+      "text": "#0B1B33",
+      "muted": "#566B88",
+      "squares": [
+        "#E8F0FA",
+        "#B9D4F5",
+        "#6FA8EE",
+        "#1F6FEB",
+        "#0B3D91"
+      ]
+    },
+    "dark": {
+      "card": "#0A1220",
+      "border": "#1B2B45",
+      "text": "#F5F9FF",
+      "muted": "#8CA3C3",
+      "squares": [
+        "#13203A",
+        "#123A7A",
+        "#1B56B8",
+        "#2F81F7",
+        "#8CC2FF"
+      ]
+    }
+  }
+}
